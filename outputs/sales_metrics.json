@@ -1,0 +1,440 @@
+{
+  "audit": {
+    "raw_rows": 4218,
+    "duplicates_removed": 18,
+    "missing_shipping_imputed": 32,
+    "cleaned_rows": 4200
+  },
+  "kpis": {
+    "total_net_revenue": 5361497.02,
+    "total_gross_sales": 5806026.82,
+    "total_profit": 1216178.56,
+    "overall_margin_pct": 22.68,
+    "total_orders": 4200,
+    "total_units_sold": 14942,
+    "unique_customers": 1362,
+    "average_order_value": 1276.55,
+    "revenue_2024": 2646957.33,
+    "revenue_2025": 2714539.69,
+    "yoy_revenue_growth_pct": 2.55
+  },
+  "monthly": [
+    {
+      "year_month": "2024-01",
+      "revenue": 181655.41,
+      "profit": 36367.44,
+      "orders": 155,
+      "margin_pct": 20.02
+    },
+    {
+      "year_month": "2024-02",
+      "revenue": 192454.48,
+      "profit": 41894.15,
+      "orders": 140,
+      "margin_pct": 21.77
+    },
+    {
+      "year_month": "2024-03",
+      "revenue": 191545.37,
+      "profit": 42623.08,
+      "orders": 155,
+      "margin_pct": 22.25
+    },
+    {
+      "year_month": "2024-04",
+      "revenue": 201905.4,
+      "profit": 45135.22,
+      "orders": 151,
+      "margin_pct": 22.35
+    },
+    {
+      "year_month": "2024-05",
+      "revenue": 184644.78,
+      "profit": 41758.47,
+      "orders": 161,
+      "margin_pct": 22.62
+    },
+    {
+      "year_month": "2024-06",
+      "revenue": 207173.75,
+      "profit": 47384.56,
+      "orders": 162,
+      "margin_pct": 22.87
+    },
+    {
+      "year_month": "2024-07",
+      "revenue": 263797.63,
+      "profit": 58390.68,
+      "orders": 202,
+      "margin_pct": 22.13
+    },
+    {
+      "year_month": "2024-08",
+      "revenue": 186914.49,
+      "profit": 35787.92,
+      "orders": 166,
+      "margin_pct": 19.15
+    },
+    {
+      "year_month": "2024-09",
+      "revenue": 210178.49,
+      "profit": 43097.58,
+      "orders": 146,
+      "margin_pct": 20.51
+    },
+    {
+      "year_month": "2024-10",
+      "revenue": 254240.45,
+      "profit": 53722.35,
+      "orders": 187,
+      "margin_pct": 21.13
+    },
+    {
+      "year_month": "2024-11",
+      "revenue": 313685.26,
+      "profit": 56805.22,
+      "orders": 261,
+      "margin_pct": 18.11
+    },
+    {
+      "year_month": "2024-12",
+      "revenue": 258761.82,
+      "profit": 46526.26,
+      "orders": 220,
+      "margin_pct": 17.98
+    },
+    {
+      "year_month": "2025-01",
+      "revenue": 205268.27,
+      "profit": 50415.06,
+      "orders": 162,
+      "margin_pct": 24.56
+    },
+    {
+      "year_month": "2025-02",
+      "revenue": 159074.47,
+      "profit": 42993.97,
+      "orders": 130,
+      "margin_pct": 27.03
+    },
+    {
+      "year_month": "2025-03",
+      "revenue": 196743.86,
+      "profit": 48040.36,
+      "orders": 156,
+      "margin_pct": 24.42
+    },
+    {
+      "year_month": "2025-04",
+      "revenue": 133850.11,
+      "profit": 37062.05,
+      "orders": 139,
+      "margin_pct": 27.69
+    },
+    {
+      "year_month": "2025-05",
+      "revenue": 216923.02,
+      "profit": 54182.11,
+      "orders": 150,
+      "margin_pct": 24.98
+    },
+    {
+      "year_month": "2025-06",
+      "revenue": 293269.26,
+      "profit": 73974.49,
+      "orders": 188,
+      "margin_pct": 25.22
+    },
+    {
+      "year_month": "2025-07",
+      "revenue": 261099.97,
+      "profit": 64835.1,
+      "orders": 187,
+      "margin_pct": 24.83
+    },
+    {
+      "year_month": "2025-08",
+      "revenue": 186438.04,
+      "profit": 48300.32,
+      "orders": 152,
+      "margin_pct": 25.91
+    },
+    {
+      "year_month": "2025-09",
+      "revenue": 211857.34,
+      "profit": 53388.65,
+      "orders": 152,
+      "margin_pct": 25.2
+    },
+    {
+      "year_month": "2025-10",
+      "revenue": 202509.47,
+      "profit": 51814.1,
+      "orders": 180,
+      "margin_pct": 25.59
+    },
+    {
+      "year_month": "2025-11",
+      "revenue": 332272.98,
+      "profit": 70639.18,
+      "orders": 248,
+      "margin_pct": 21.26
+    },
+    {
+      "year_month": "2025-12",
+      "revenue": 315232.9,
+      "profit": 71040.24,
+      "orders": 250,
+      "margin_pct": 22.54
+    }
+  ],
+  "categories": [
+    {
+      "category": "Technology",
+      "revenue": 3871666.99,
+      "profit": 863766.46,
+      "units": 7713,
+      "orders": 2130,
+      "margin_pct": 22.31,
+      "rev_share_pct": 72.21
+    },
+    {
+      "category": "Office Furniture",
+      "revenue": 1251622.07,
+      "profit": 267343.63,
+      "units": 3730,
+      "orders": 1051,
+      "margin_pct": 21.36,
+      "rev_share_pct": 23.34
+    },
+    {
+      "category": "Office Supplies",
+      "revenue": 238207.96,
+      "profit": 85068.47,
+      "units": 3499,
+      "orders": 1019,
+      "margin_pct": 35.71,
+      "rev_share_pct": 4.44
+    }
+  ],
+  "top_products": [
+    {
+      "category": "Technology",
+      "product_name": "ProBook 15 Ultra Laptop",
+      "revenue": 1457791.63,
+      "profit": 270049.26,
+      "units": 1224,
+      "orders": 343,
+      "margin_pct": 18.52
+    },
+    {
+      "category": "Technology",
+      "product_name": "AeroTab Pro 12 Tablet",
+      "revenue": 1079447.32,
+      "profit": 238677.92,
+      "units": 1609,
+      "orders": 426,
+      "margin_pct": 22.11
+    },
+    {
+      "category": "Technology",
+      "product_name": "ClearView 27\" 4K Monitor",
+      "revenue": 641363.98,
+      "profit": 146947.91,
+      "units": 1577,
+      "orders": 453,
+      "margin_pct": 22.91
+    },
+    {
+      "category": "Office Furniture",
+      "product_name": "StandUp Motorized Desk",
+      "revenue": 480601.59,
+      "profit": 104606.22,
+      "units": 779,
+      "orders": 208,
+      "margin_pct": 21.77
+    },
+    {
+      "category": "Office Furniture",
+      "product_name": "ErgoFlex Executive Chair",
+      "revenue": 469716.68,
+      "profit": 117506.98,
+      "units": 1011,
+      "orders": 292,
+      "margin_pct": 25.02
+    },
+    {
+      "category": "Technology",
+      "product_name": "NoiseCancel Studio Headphones",
+      "revenue": 460086.71,
+      "profit": 145977.66,
+      "units": 1939,
+      "orders": 530,
+      "margin_pct": 31.73
+    },
+    {
+      "category": "Technology",
+      "product_name": "SmartHub Mesh Router",
+      "revenue": 232977.35,
+      "profit": 62113.71,
+      "units": 1364,
+      "orders": 378,
+      "margin_pct": 26.66
+    },
+    {
+      "category": "Office Furniture",
+      "product_name": "Modular Steel Filing Cabinet",
+      "revenue": 209402.26,
+      "profit": 24910.26,
+      "units": 852,
+      "orders": 233,
+      "margin_pct": 11.9
+    },
+    {
+      "category": "Office Supplies",
+      "product_name": "LaserJet Toner Value Pack",
+      "revenue": 135597.26,
+      "profit": 45148.19,
+      "units": 1051,
+      "orders": 312,
+      "margin_pct": 33.3
+    },
+    {
+      "category": "Office Furniture",
+      "product_name": "Studio LED Task Lamp",
+      "revenue": 91901.54,
+      "profit": 20320.17,
+      "units": 1088,
+      "orders": 318,
+      "margin_pct": 22.11
+    },
+    {
+      "category": "Office Supplies",
+      "product_name": "Premium Recycled Paper Case",
+      "revenue": 60998.99,
+      "profit": 22802.4,
+      "units": 1315,
+      "orders": 376,
+      "margin_pct": 37.38
+    },
+    {
+      "category": "Office Supplies",
+      "product_name": "Executive Leather Planner Set",
+      "revenue": 41611.71,
+      "profit": 17117.88,
+      "units": 1133,
+      "orders": 331,
+      "margin_pct": 41.14
+    }
+  ],
+  "regions": [
+    {
+      "region": "North America",
+      "revenue": 2049356.4,
+      "profit": 479898.18,
+      "orders": 1426,
+      "margin_pct": 23.42,
+      "avg_discount_pct": 6.5
+    },
+    {
+      "region": "Europe",
+      "revenue": 1419377.17,
+      "profit": 331061.26,
+      "orders": 1132,
+      "margin_pct": 23.32,
+      "avg_discount_pct": 6.92
+    },
+    {
+      "region": "Asia-Pacific",
+      "revenue": 1229585.43,
+      "profit": 284052.83,
+      "orders": 1038,
+      "margin_pct": 23.1,
+      "avg_discount_pct": 7.12
+    },
+    {
+      "region": "Latin America",
+      "revenue": 663178.02,
+      "profit": 121166.29,
+      "orders": 604,
+      "margin_pct": 18.27,
+      "avg_discount_pct": 12.62
+    }
+  ],
+  "segments": [
+    {
+      "segment": "Corporate",
+      "revenue": 2958772.14,
+      "profit": 678906.0,
+      "orders": 1486,
+      "aov": 1991.1,
+      "margin_pct": 22.95
+    },
+    {
+      "segment": "Small Business",
+      "revenue": 1493174.91,
+      "profit": 335631.83,
+      "orders": 1406,
+      "aov": 1062.0,
+      "margin_pct": 22.48
+    },
+    {
+      "segment": "Consumer",
+      "revenue": 909549.97,
+      "profit": 201640.73,
+      "orders": 1308,
+      "aov": 695.37,
+      "margin_pct": 22.17
+    }
+  ],
+  "discount_impact": [
+    {
+      "discount_rate": 0.0,
+      "discount_label": "0% Discount",
+      "orders": 1418,
+      "revenue": 1902947.06,
+      "profit": 546494.73,
+      "margin_pct": 28.72
+    },
+    {
+      "discount_rate": 0.05,
+      "discount_label": "5% Discount",
+      "orders": 990,
+      "revenue": 1387708.18,
+      "profit": 340346.0,
+      "margin_pct": 24.53
+    },
+    {
+      "discount_rate": 0.1,
+      "discount_label": "10% Discount",
+      "orders": 792,
+      "revenue": 959088.89,
+      "profit": 201172.31,
+      "margin_pct": 20.98
+    },
+    {
+      "discount_rate": 0.15,
+      "discount_label": "15% Discount",
+      "orders": 542,
+      "revenue": 629873.7,
+      "profit": 102409.18,
+      "margin_pct": 16.26
+    },
+    {
+      "discount_rate": 0.2,
+      "discount_label": "20% Discount",
+      "orders": 262,
+      "revenue": 295382.83,
+      "profit": 30420.47,
+      "margin_pct": 10.3
+    },
+    {
+      "discount_rate": 0.3,
+      "discount_label": "30% Discount",
+      "orders": 196,
+      "revenue": 186496.36,
+      "profit": -4664.13,
+      "margin_pct": -2.5
+    }
+  ]
+}

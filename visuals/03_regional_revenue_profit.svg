@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 540" width="1100" height="540" style="font-family:Segoe UI,Arial,sans-serif;background:#ffffff">
+<text x="40" y="44" font-size="22" font-weight="700" fill="#0F172A">Regional Revenue vs. Profit Performance</text>
+<text x="40" y="68" font-size="13" fill="#475569">North America leads volume &amp; margin; Latin America shows discount drag</text>
+<rect x="790" y="36" width="16" height="10" rx="2" fill="#2563EB"/>
+<text x="812" y="45" font-size="12" font-weight="600" fill="#0F172A">Net Revenue</text>
+<rect x="935" y="36" width="16" height="10" rx="2" fill="#10B981"/>
+<text x="957" y="45" font-size="12" font-weight="600" fill="#0F172A">Gross Profit</text>
+<line x1="95" y1="470.0" x2="1060" y2="470.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="85" y="474.0" text-anchor="end" font-size="11" fill="#475569">$0</text>
+<line x1="95" y1="397.0" x2="1060" y2="397.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="85" y="401.0" text-anchor="end" font-size="11" fill="#475569">$471.4K</text>
+<line x1="95" y1="324.0" x2="1060" y2="324.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="85" y="328.0" text-anchor="end" font-size="11" fill="#475569">$942.7K</text>
+<line x1="95" y1="251.0" x2="1060" y2="251.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="85" y="255.0" text-anchor="end" font-size="11" fill="#475569">$1.41M</text>
+<line x1="95" y1="178.0" x2="1060" y2="178.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="85" y="182.0" text-anchor="end" font-size="11" fill="#475569">$1.89M</text>
+<line x1="95" y1="105.0" x2="1060" y2="105.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="85" y="109.0" text-anchor="end" font-size="11" fill="#475569">$2.36M</text>
+<rect x="167.6" y="152.6" width="44.0" height="317.4" rx="4" fill="#2563EB"/>
+<rect x="219.6" y="395.7" width="44.0" height="74.3" rx="4" fill="#10B981"/>
+<text x="189.6" y="146.6" text-anchor="middle" font-size="10" font-weight="700" fill="#2563EB">$2.05M</text>
+<text x="241.6" y="389.7" text-anchor="middle" font-size="10" font-weight="700" fill="#10B981">$479.9K</text>
+<text x="215.6" y="494" text-anchor="middle" font-size="12" font-weight="600" fill="#0F172A">North America</text>
+<rect x="408.9" y="250.2" width="44.0" height="219.8" rx="4" fill="#2563EB"/>
+<rect x="460.9" y="418.7" width="44.0" height="51.3" rx="4" fill="#10B981"/>
+<text x="430.9" y="244.2" text-anchor="middle" font-size="10" font-weight="700" fill="#2563EB">$1.42M</text>
+<text x="482.9" y="412.7" text-anchor="middle" font-size="10" font-weight="700" fill="#10B981">$331.1K</text>
+<text x="456.9" y="494" text-anchor="middle" font-size="12" font-weight="600" fill="#0F172A">Europe</text>
+<rect x="650.1" y="279.6" width="44.0" height="190.4" rx="4" fill="#2563EB"/>
+<rect x="702.1" y="426.0" width="44.0" height="44.0" rx="4" fill="#10B981"/>
+<text x="672.1" y="273.6" text-anchor="middle" font-size="10" font-weight="700" fill="#2563EB">$1.23M</text>
+<text x="724.1" y="420.0" text-anchor="middle" font-size="10" font-weight="700" fill="#10B981">$284.1K</text>
+<text x="698.1" y="494" text-anchor="middle" font-size="12" font-weight="600" fill="#0F172A">Asia-Pacific</text>
+<rect x="891.4" y="367.3" width="44.0" height="102.7" rx="4" fill="#2563EB"/>
+<rect x="943.4" y="451.2" width="44.0" height="18.8" rx="4" fill="#10B981"/>
+<text x="913.4" y="361.3" text-anchor="middle" font-size="10" font-weight="700" fill="#2563EB">$663.2K</text>
+<text x="965.4" y="445.2" text-anchor="middle" font-size="10" font-weight="700" fill="#10B981">$121.2K</text>
+<text x="939.4" y="494" text-anchor="middle" font-size="12" font-weight="600" fill="#0F172A">Latin America</text>
+</svg>
